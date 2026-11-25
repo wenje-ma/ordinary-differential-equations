@@ -2,11 +2,11 @@
 
 > **定理 2.5 (只依赖于 $y$ 的积分因子)**
 > 
-> 充要条件为 $\frac{\frac{\partial{Q}}{\partial{x}}-\frac{\partial{P}}{\partial{y}}}P=H\left(y\right)$ 只依赖于 $y$, 此时 $\mu\left(y\right)=e^{\int{H}\left(y\right)\mathrm{d}y}$.
+> 充要条件为 $\frac{\frac{\partial{}Q}{\partial{}x}-\frac{\partial{}P}{\partial{}y}}P=H\left(y\right)$ 只依赖于 $y$, 此时 $\mu\left(y\right)=e^{\int{}H\left(y\right)\mathrm{d}y}$.
 
 > **定理 2.6 (积分因子与通积分的任意函数之积)**
 > 
-> 若 $\mu$ 是积分因子且 $\mu{P}\mathrm{d}x+\mu{Q}\mathrm{d}y=d\Phi$, 则 $\mu{g}\left(\Phi\right)$ 也是积分因子.
+> 若 $\mu$ 是积分因子且 $\mu{}P\mathrm{d}x+\mu{}Q\mathrm{d}y=d\Phi$, 则 $\mu{}g\left(\Phi\right)$ 也是积分因子.
 
 > **定理 3.1 (皮卡存在和唯一性定理)**
 > 
@@ -18,7 +18,7 @@
 
 > **定理 3.2 (奥斯古德条件下解的唯一性)**
 > 
-> 若 $\left|f\left(x,y_1\right)-f\left(x,y_2\right)\right|\le{F}\left(\left|y_1-y_2\right|\right)$ 且 $\int_0^{r_1}\frac{\mathrm{d}r}{F\left(r\right)}=+\infty$, 则解唯一.
+> 若 $\left|f\left(x,y_1\right)-f\left(x,y_2\right)\right|\le{}F\left(\left|y_1-y_2\right|\right)$ 且 $\int_0^{r_1}\frac{\mathrm{d}r}{F\left(r\right)}=+\infty$, 则解唯一.
 
 > **定理 3.3 (佩亚诺存在定理)**
 > 
@@ -30,7 +30,7 @@
 
 ### 解答 2-3 题4
 
-设 $y=C\left(x\right)e^{-\int{p}\mathrm{d}x}$, 代入方程得 $C'\left(x\right)=q\left(x\right)e^{\int{p}\mathrm{d}x}$. 积分后即得与积分因子法一致的结果.
+设 $y=C\left(x\right)e^{-\int{}p\mathrm{d}x}$, 代入方程得 $C'\left(x\right)=q\left(x\right)e^{\int{}p\mathrm{d}x}$. 积分后即得与积分因子法一致的结果.
 
 $\blacksquare$
 
@@ -40,7 +40,7 @@ $\blacksquare$
 
 ### 解答 2-3 题5
 
-由齐次线性方程的通解 与非齐次线性方程的通解 (积分因子法), $y\left(x+\omega\right)=y\left(x\right)$ 等价于 $e^{-\int_0^\omega{p}}=1$, 即 $\overline{p}=0$. 非齐次时唯一周期解当且仅当 $\overline{p}\ne0$.
+由齐次线性方程的通解 与非齐次线性方程的通解 (积分因子法), $y\left(x+\omega\right)=y\left(x\right)$ 等价于 $e^{-\int_0^\omega{}p}=1$, 即 $\overline{p}=0$. 非齐次时唯一周期解当且仅当 $\overline{p}\ne0$.
 
 $\blacksquare$
 

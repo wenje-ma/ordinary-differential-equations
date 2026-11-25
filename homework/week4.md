@@ -2,11 +2,11 @@
 
 > **定理 2.5 (只依赖于 $y$ 的积分因子)**
 > 
-> 充要条件为 $\frac{\frac{\partial{Q}}{\partial{x}}-\frac{\partial{P}}{\partial{y}}}P=H\left(y\right)$ 只依赖于 $y$, 此时 $\mu\left(y\right)=e^{\int{H}\left(y\right)\mathrm{d}y}$.
+> 充要条件为 $\frac{\frac{\partial{}Q}{\partial{}x}-\frac{\partial{}P}{\partial{}y}}P=H\left(y\right)$ 只依赖于 $y$, 此时 $\mu\left(y\right)=e^{\int{}H\left(y\right)\mathrm{d}y}$.
 
 > **定理 2.6 (积分因子与通积分的任意函数之积)**
 > 
-> 若 $\mu$ 是积分因子且 $\mu{P}\mathrm{d}x+\mu{Q}\mathrm{d}y=d\Phi$, 则 $\mu{g}\left(\Phi\right)$ 也是积分因子.
+> 若 $\mu$ 是积分因子且 $\mu{}P\mathrm{d}x+\mu{}Q\mathrm{d}y=d\Phi$, 则 $\mu{}g\left(\Phi\right)$ 也是积分因子.
 
 > **定理 3.1 (皮卡存在和唯一性定理)**
 > 
@@ -18,7 +18,7 @@
 
 > **定理 3.2 (奥斯古德条件下解的唯一性)**
 > 
-> 若 $\left|f\left(x,y_1\right)-f\left(x,y_2\right)\right|\le{F}\left(\left|y_1-y_2\right|\right)$ 且 $\int_0^{r_1}\frac{\mathrm{d}r}{F\left(r\right)}=+\infty$, 则解唯一.
+> 若 $\left|f\left(x,y_1\right)-f\left(x,y_2\right)\right|\le{}F\left(\left|y_1-y_2\right|\right)$ 且 $\int_0^{r_1}\frac{\mathrm{d}r}{F\left(r\right)}=+\infty$, 则解唯一.
 
 > **定理 3.3 (佩亚诺存在定理)**
 > 
@@ -30,7 +30,7 @@
 
 ### 解答 2-5 题2
 
-由 $\frac{\mu'}{\mu}=\frac{P_y-Q_x}{Q\varphi_x-P\varphi_y}=f\left(\varphi\right)$, 得 $\mu=e^{\int{f}\left(\varphi\right)\mathrm{d}\varphi}$.
+由 $\frac{\mu'}{\mu}=\frac{P_y-Q_x}{Q\varphi_x-P\varphi_y}=f\left(\varphi\right)$, 得 $\mu=e^{\int{}f\left(\varphi\right)\mathrm{d}\varphi}$.
 
 $\blacksquare$
 
@@ -40,7 +40,7 @@ $\blacksquare$
 
 ### 解答 2-5 题4
 
-正方向: $\mu{g}\left(\Phi\right)$ 乘后为全微分. 逆定理: $d\Psi=\frac{\mu_1}{\mu}d\Phi$, 故 $\Psi$ 只是 $\Phi$ 的函数.
+正方向: $\mu{}g\left(\Phi\right)$ 乘后为全微分. 逆定理: $d\Psi=\frac{\mu_1}{\mu}d\Phi$, 故 $\Psi$ 只是 $\Phi$ 的函数.
 
 $\blacksquare$
 

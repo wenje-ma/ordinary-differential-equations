@@ -10,7 +10,7 @@
 
 > **定理 3.5 (条形区域上解的整体存在性)**
 > 
-> 若 $\left|f\left(x,y\right)\right|\le{A}\left(x\right)\left|y\right|+B\left(x\right)$, 则解以整个条形区域为最大存在区间.
+> 若 $\left|f\left(x,y\right)\right|\le{}A\left(x\right)\left|y\right|+B\left(x\right)$, 则解以整个条形区域为最大存在区间.
 
 > **定理 3.6 (第一比较定理)**
 > 
@@ -22,7 +22,7 @@
 
 > **定理 3.8 (第二比较定理)**
 > 
-> 若 $f\le{F}$, 且 $\varphi$ 为最小/最大解, 则 $\varphi\le\Phi$.
+> 若 $f\le{}F$, 且 $\varphi$ 为最小/最大解, 则 $\varphi\le\Phi$.
 
 ## 3-3 题3
 
@@ -76,11 +76,11 @@ $\blacksquare$
 
 ## 4-1 题1(3)
 
-求解 $2xp=2\tan{y}+p^3\cos^2y$.
+求解 $2xp=2\tan{}y+p^3\cos^2y$.
 
 ### 解答 4-1 题1(3)
 
-由微分法, 令 $u=p\cos{y}$, 得通解 $\sin{y}=Cx-\frac{C^3}2$, 特解 $x=\frac32\left(\sin{y}\right)^{2/3}$.
+由微分法, 令 $u=p\cos{}y$, 得通解 $\sin{}y=Cx-\frac{C^3}2$, 特解 $x=\frac32\left(\sin{}y\right)^{2/3}$.
 
 $\blacksquare$
 
@@ -90,7 +90,7 @@ $\blacksquare$
 
 ### 解答 4-1 题2(2)
 
-由参数法, $x=\cosh{t}$, $p=\frac1{\sqrt3}\sinh{t}$. 积分得 $y=\frac1{2\sqrt3}\left(\sinh{t}\cosh{t}-t\right)+C$.
+由参数法, $x=\cosh{}t$, $p=\frac1{\sqrt3}\sinh{}t$. 积分得 $y=\frac1{2\sqrt3}\left(\sinh{}t\cosh{}t-t\right)+C$.
 
 $\blacksquare$
 

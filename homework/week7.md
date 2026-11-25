@@ -56,7 +56,7 @@ $\blacksquare$
 
 ### 解答 5-4 题2
 
-由**定理 5.3 的推论 (解对初值的连续可微性)** 与变分方程, 对积分方程 $\varphi=\eta+\int{f}\mathrm{d}t$ 关于 $\eta$ 求导, 得 $\frac{\mathrm{d}z}{\mathrm{d}x}=f_y\left(x,\varphi\right)z$, $z\left(x_0\right)=I_n$.
+由**定理 5.3 的推论 (解对初值的连续可微性)** 与变分方程, 对积分方程 $\varphi=\eta+\int{}f\mathrm{d}t$ 关于 $\eta$ 求导, 得 $\frac{\mathrm{d}z}{\mathrm{d}x}=f_y\left(x,\varphi\right)z$, $z\left(x_0\right)=I_n$.
 
 $\blacksquare$
 
@@ -76,7 +76,7 @@ $\blacksquare$
 
 ### 解答 6-1 题1(3)
 
-$y_1=C_1\cos{t}+C_2\sin{t}$, $y_2=-C_1\sin{t}+C_2\cos{t}$.
+$y_1=C_1\cos{}t+C_2\sin{}t$, $y_2=-C_1\sin{}t+C_2\cos{}t$.
 
 $\blacksquare$
 
@@ -126,6 +126,6 @@ $\blacksquare$
 
 ### 解答 6-2 题1(2)
 
-由**引理 6.6 (方程组有指数型非零解的充要条件)**, 特征根 $\lambda=\pm{i}a$. 由附注 2 (从复值解提取实值解的方法), 取实部虚部得 $y=C_1\begin{bmatrix}\cos{a}x\\-\sin{a}x\end{bmatrix}+C_2\begin{bmatrix}\sin{a}x\\\cos{a}x\end{bmatrix}$.
+由**引理 6.6 (方程组有指数型非零解的充要条件)**, 特征根 $\lambda=\pm{}ia$. 由附注 2 (从复值解提取实值解的方法), 取实部虚部得 $y=C_1\begin{bmatrix}\cos{}ax\\-\sin{}ax\end{bmatrix}+C_2\begin{bmatrix}\sin{}ax\\\cos{}ax\end{bmatrix}$.
 
 $\blacksquare$

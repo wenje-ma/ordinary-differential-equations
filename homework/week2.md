@@ -2,11 +2,11 @@
 
 > **定理 2.1 (恰当方程的判别与通积分公式)**
 > 
-> 方程 $P\mathrm{d}x+Q\mathrm{d}y=0$ 为恰当方程的充要条件是 $\frac{\partial{P}}{\partial{y}}\equiv\frac{\partial{Q}}{\partial{x}}$.
+> 方程 $P\mathrm{d}x+Q\mathrm{d}y=0$ 为恰当方程的充要条件是 $\frac{\partial{}P}{\partial{}y}\equiv\frac{\partial{}Q}{\partial{}x}$.
 
 ## 2-2 题1(5)
 
-求解 $\frac{\mathrm{d}y}{\mathrm{d}x}=\left(\cos{x}\cos2y\right)^2$.
+求解 $\frac{\mathrm{d}y}{\mathrm{d}x}=\left(\cos{}x\cos2y\right)^2$.
 
 ### 解答 2-2 题1(5)
 
@@ -66,11 +66,11 @@ $\blacksquare$
 
 ## 2-3 题1(2)
 
-求解 $\frac{\mathrm{d}y}{\mathrm{d}x}+y\tan{x}=\sin2x$.
+求解 $\frac{\mathrm{d}y}{\mathrm{d}x}+y\tan{}x=\sin2x$.
 
 ### 解答 2-3 题1(2)
 
-由非齐次线性方程的通解 (积分因子法), 积分因子 $\mu=\sec{x}$. 积分得 $y\sec{x}=-2\cos{x}+C$, 故 $y=C\cos{x}-2\cos^2x$.
+由非齐次线性方程的通解 (积分因子法), 积分因子 $\mu=\sec{}x$. 积分得 $y\sec{}x=-2\cos{}x+C$, 故 $y=C\cos{}x-2\cos^2x$.
 
 $\blacksquare$
 
@@ -80,7 +80,7 @@ $\blacksquare$
 
 ### 解答 2-3 题1(4)
 
-积分因子 $\mu=\sqrt{\frac{1-x}{1+x}}$. 积分得 $\mu{y}=1+\frac12\left(x\sqrt{1-x^2}+\arcsin{x}\right)$. 故 $y=\sqrt{\frac{1+x}{1-x}}\left[1+\frac12\left(x\sqrt{1-x^2}+\arcsin{x}\right)\right]$.
+积分因子 $\mu=\sqrt{\frac{1-x}{1+x}}$. 积分得 $\mu{}y=1+\frac12\left(x\sqrt{1-x^2}+\arcsin{}x\right)$. 故 $y=\sqrt{\frac{1+x}{1-x}}\left[1+\frac12\left(x\sqrt{1-x^2}+\arcsin{}x\right)\right]$.
 
 $\blacksquare$
 

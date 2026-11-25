@@ -24,7 +24,7 @@ $\blacksquare$
 
 ### 解答 6-3 题6
 
-设 $y=\sum{C}_k\left(x\right)\varphi_k\left(x\right)$, 令 $\sum{C}_k'\varphi_k^{\left(j\right)}=0$ ($j=0,\cdots,n-2$), 得 $C_k'=\frac{W_k}{W}f$.
+设 $y=\sum{}C_k\left(x\right)\varphi_k\left(x\right)$, 令 $\sum{}C_k'\varphi_k^{\left(j\right)}=0$ ($j=0,\cdots,n-2$), 得 $C_k'=\frac{W_k}{W}f$.
 
 $\blacksquare$
 
@@ -40,11 +40,11 @@ $\blacksquare$
 
 ## 6-3 题9
 
-求解强迫振动方程 $mx''+kx=p\cos\omega{t}$.
+求解强迫振动方程 $mx''+kx=p\cos\omega{}t$.
 
 ### 解答 6-3 题9
 
-由**定理 6.6* (常系数齐次线性微分方程的特征根解法)** 与待定系数法 (对特殊非齐次项预先设定特解形式), $\omega\ne\omega_0$ 时 $x=C_1\cos\omega_0t+C_2\sin\omega_0t+\frac{p}{m\left(\omega_0^2-\omega^2\right)}\cos\omega{t}$; $\omega=\omega_0$ 时共振.
+由**定理 6.6* (常系数齐次线性微分方程的特征根解法)** 与待定系数法 (对特殊非齐次项预先设定特解形式), $\omega\ne\omega_0$ 时 $x=C_1\cos\omega_0t+C_2\sin\omega_0t+\frac{p}{m\left(\omega_0^2-\omega^2\right)}\cos\omega{}t$; $\omega=\omega_0$ 时共振.
 
 $\blacksquare$
 
@@ -70,11 +70,11 @@ $\blacksquare$
 
 ## 6-3 题10(9)
 
-求解 $y^{\left(4\right)}+2y''+y=\sin{x}$, $y\left(0\right)=1$, $y'\left(0\right)=-2$, $y''\left(0\right)=3$, $y'''\left(0\right)=0$.
+求解 $y^{\left(4\right)}+2y''+y=\sin{}x$, $y\left(0\right)=1$, $y'\left(0\right)=-2$, $y''\left(0\right)=3$, $y'''\left(0\right)=0$.
 
 ### 解答 6-3 题10(9)
 
-$\lambda=\pm{i}$ 二重根. 特解 $-\frac18x^2\sin{x}$. 代入初值得 $y=\left(1+\frac58x\right)\cos{x}+\left(2x-\frac{21}8-\frac18x^2\right)\sin{x}$.
+$\lambda=\pm{}i$ 二重根. 特解 $-\frac18x^2\sin{}x$. 代入初值得 $y=\left(1+\frac58x\right)\cos{}x+\left(2x-\frac{21}8-\frac18x^2\right)\sin{}x$.
 
 $\blacksquare$
 

@@ -26,7 +26,7 @@
 
 > **引理 6.6 (方程组有指数型非零解的充要条件)**
 > 
-> $y=e^{\lambda{x}}r$ 是解当且仅当 $\lambda$ 是 $A$ 的特征根, $r$ 为对应特征向量.
+> $y=e^{\lambda{}x}r$ 是解当且仅当 $\lambda$ 是 $A$ 的特征根, $r$ 为对应特征向量.
 
 > **定理 6.6 (有重特征根时常系数齐次线性微分方程组的基解矩阵)**
 > 
@@ -48,7 +48,7 @@ $\blacksquare$
 
 ## 6-2 题2(2)
 
-求 $y'=\begin{bmatrix}0&-n^2\\-n^2&0\end{bmatrix}y+\begin{bmatrix}\cos{n}x\\\sin{n}x\end{bmatrix}$ 的通解.
+求 $y'=\begin{bmatrix}0&-n^2\\-n^2&0\end{bmatrix}y+\begin{bmatrix}\cos{}nx\\\sin{}nx\end{bmatrix}$ 的通解.
 
 ### 解答 6-2 题2(2)
 
@@ -62,7 +62,7 @@ $\blacksquare$
 
 ### 解答 6-2 题2(4)
 
-特征根 $\lambda=1,\pm{i}$. 由附注 2 (从复值解提取实值解的方法) 取实部虚部. 特解设为一次式 $\left(-1,x,0\right)^{\top}$.
+特征根 $\lambda=1,\pm{}i$. 由附注 2 (从复值解提取实值解的方法) 取实部虚部. 特解设为一次式 $\left(-1,x,0\right)^{\top}$.
 
 $\blacksquare$
 
@@ -92,7 +92,7 @@ $\blacksquare$
 
 ### 解答 6-2 题4
 
-由附注 2 (从复值解提取实值解的方法), 通解为 $C_1e^{at}\left(\cos{b}t,\sin{b}t\right)^{\top}+C_2e^{at}\left(\sin{b}t,-\cos{b}t\right)^{\top}$.
+由附注 2 (从复值解提取实值解的方法), 通解为 $C_1e^{at}\left(\cos{}bt,\sin{}bt\right)^{\top}+C_2e^{at}\left(\sin{}bt,-\cos{}bt\right)^{\top}$.
 
 $\blacksquare$
 
@@ -102,7 +102,7 @@ $\blacksquare$
 
 ### 解答 6-2 题5
 
-由**定理 6.6 (有重特征根时常系数齐次线性微分方程组的基解矩阵)**, 解为 $e^{\lambda{x}}$ 乘多项式. 充分性: $\mathrm{Re}\,\lambda<0$ 时多项式增长慢于指数衰减. 必要性: 由**引理 6.6 (方程组有指数型非零解的充要条件)**, 若有 $\mathrm{Re}\,\lambda\ge0$ 的特征根, 对应解不趋于零.
+由**定理 6.6 (有重特征根时常系数齐次线性微分方程组的基解矩阵)**, 解为 $e^{\lambda{}x}$ 乘多项式. 充分性: $\mathrm{Re}\,\lambda<0$ 时多项式增长慢于指数衰减. 必要性: 由**引理 6.6 (方程组有指数型非零解的充要条件)**, 若有 $\mathrm{Re}\,\lambda\ge0$ 的特征根, 对应解不趋于零.
 
 $\blacksquare$
 
@@ -112,7 +112,7 @@ $\blacksquare$
 
 ### 解答 6-3 题3
 
-(1) 由刘维尔公式 (朗斯基行列式的演化公式), $a_1\left(x\right)=0$, 故 $W\left(x\right)\equiv{W}\left(x_0\right)$. (2) $q\left(x\right)=-1$, 通解 $y=C_1e^x+C_2e^{-x}$.
+(1) 由刘维尔公式 (朗斯基行列式的演化公式), $a_1\left(x\right)=0$, 故 $W\left(x\right)\equiv{}W\left(x_0\right)$. (2) $q\left(x\right)=-1$, 通解 $y=C_1e^x+C_2e^{-x}$.
 
 $\blacksquare$
 
