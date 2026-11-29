@@ -2,11 +2,11 @@
 
 > **定理 5.1 (解对参数的连续依赖性)**
 > 
-> $f$ 连续且对 $y$ 满足利普希茨条件时, 解 $y=\varphi\left(x,\lambda\right)$ 连续.
+> $f$ 连续且对 $y$ 满足 Lipschitz 条件时, 解 $y=\varphi\left(x,\lambda\right)$ 连续.
 
 > **定理 5.2 (解对初值的大范围连续依赖性)**
 > 
-> 局部利普希茨条件下, 解在有界闭区间上对初值连续依赖.
+> 局部 Lipschitz 条件下, 解在有界闭区间上对初值连续依赖.
 
 > **定理 5.3 (解对参数的连续可微性)**
 > 
@@ -24,11 +24,11 @@
 > 
 > 解空间为 $n$ 维.
 
-> **定理 6.2 (朗斯基行列式判别法)**
+> **定理 6.2 (Wronski 行列式判别法)**
 > 
 > 解组线性无关当且仅当 $W\left(x\right)\ne0$.
 
-> **引理 6.3 (朗斯基行列式的刘维尔公式)**
+> **引理 6.3 (Wronski 行列式的 Liouville 公式)**
 > 
 > $W\left(x\right)=W\left(x_0\right)e^{\int_{x_0}^x\mathrm{tr}A\left(s\right)\mathrm{d}s}$.
 
@@ -46,7 +46,7 @@
 
 ### 解答 5-4 题1
 
-由**定理 5.3 (解对参数的连续可微性)** 与雅可比矩阵, 对积分方程两端关于 $\lambda$ 求导, 得 $\frac{\mathrm{d}z}{\mathrm{d}x}=Az+B$, $z\left(x_0\right)=0$.
+由**定理 5.3 (解对参数的连续可微性)** 与 Jacobi 矩阵, 对积分方程两端关于 $\lambda$ 求导, 得 $\frac{\mathrm{d}z}{\mathrm{d}x}=Az+B$, $z\left(x_0\right)=0$.
 
 $\blacksquare$
 
@@ -106,7 +106,7 @@ $\blacksquare$
 
 ### 解答 6-1 题4
 
-由**定理 6.2 (朗斯基行列式判别法)**, $\Phi$ 可逆, 故 $A\Phi=B\Phi$ 蕴含 $A=B$.
+由**定理 6.2 (Wronski 行列式判别法)**, $\Phi$ 可逆, 故 $A\Phi=B\Phi$ 蕴含 $A=B$.
 
 $\blacksquare$
 

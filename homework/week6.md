@@ -76,11 +76,11 @@ $\blacksquare$
 
 ## 5-2 题2
 
-叙述并证明 $n$ 维向量形式的皮卡存在唯一性定理与佩亚诺存在定理.
+叙述并证明 $n$ 维向量形式的 Picard 存在唯一性定理与 Peano 存在定理.
 
 ### 解答 5-2 题2
 
-由标准微分方程组与向量形式 及积分方程等价性, 柯西问题等价于积分方程. 由皮卡序列及其一致收敛估计 与魏尔斯特拉斯判别法 (一致收敛), 皮卡序列一致收敛, 取极限得解. 唯一性由阿斯科利引理与格朗沃尔不等式 中的格朗沃尔不等式给出. 佩亚诺定理由欧拉折线与阿斯科利引理与格朗沃尔不等式 中的阿斯科利引理证明.
+由标准微分方程组与向量形式 及积分方程等价性, Cauchy 问题等价于积分方程. 由 Picard 序列及其一致收敛估计 与 Weierstrass 判别法 (一致收敛), Picard 序列一致收敛, 取极限得解. 唯一性由 Ascoli 引理与 Gronwall 不等式 中的 Gronwall 不等式给出. Peano 定理由 Euler 折线与 Ascoli 引理与 Gronwall 不等式 中的 Ascoli 引理证明.
 
 $\blacksquare$
 
@@ -90,7 +90,7 @@ $\blacksquare$
 
 ### 解答 5-2 题3
 
-$f\left(x,y\right)=A\left(x\right)y+e\left(x\right)$ 连续. 由利普希茨条件, $\left|f\left(x,y_1\right)-f\left(x,y_2\right)\right|\le\left\|A\left(x\right)\right\|\left|y_1-y_2\right|$, 局部利普希茨. 由皮卡存在唯一性定理 ($n$ 维向量形式) 局部存在唯一. 由格朗沃尔不等式, 解在有界区间上有界, 故可延拓到整个区间.
+$f\left(x,y\right)=A\left(x\right)y+e\left(x\right)$ 连续. 由 Lipschitz 条件, $\left|f\left(x,y_1\right)-f\left(x,y_2\right)\right|\le\left\|A\left(x\right)\right\|\left|y_1-y_2\right|$, 局部 Lipschitz. 由 Picard 存在唯一性定理 ($n$ 维向量形式) 局部存在唯一. 由 Gronwall 不等式, 解在有界区间上有界, 故可延拓到整个区间.
 
 $\blacksquare$
 
@@ -100,7 +100,7 @@ $\blacksquare$
 
 ### 解答 5-3 题2
 
-由积分方程与柯西问题的等价性 与阿斯科利引理, 任一收敛子列的极限满足积分方程. 由唯一性, 所有子列收敛到同一极限, 故整体一致收敛.
+由积分方程与 Cauchy 问题的等价性 与 Ascoli 引理, 任一收敛子列的极限满足积分方程. 由唯一性, 所有子列收敛到同一极限, 故整体一致收敛.
 
 $\blacksquare$
 

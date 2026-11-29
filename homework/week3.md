@@ -8,11 +8,11 @@
 > 
 > 若 $\mu$ 是积分因子且 $\mu{}P\mathrm{d}x+\mu{}Q\mathrm{d}y=d\Phi$, 则 $\mu{}g\left(\Phi\right)$ 也是积分因子.
 
-> **定理 3.1 (皮卡存在和唯一性定理)**
+> **定理 3.1 (Picard 存在和唯一性定理)**
 > 
-> $f$ 连续且满足利普希茨条件时初值问题有唯一解.
+> $f$ 连续且满足 Lipschitz 条件时初值问题有唯一解.
 
-> **引理 3.2 (欧拉折线的积分关系式)**
+> **引理 3.2 (Euler 折线的积分关系式)**
 > 
 > $\rho_n\left(x\right)=y_0+\int_{x_0}^xf\left(t,\rho_n\left(t\right)\right)\mathrm{d}t+\delta_n\left(x\right)$, 其中 $\delta_n\to0$ 一致.
 
@@ -20,7 +20,7 @@
 > 
 > 若 $\left|f\left(x,y_1\right)-f\left(x,y_2\right)\right|\le{}F\left(\left|y_1-y_2\right|\right)$ 且 $\int_0^{r_1}\frac{\mathrm{d}r}{F\left(r\right)}=+\infty$, 则解唯一.
 
-> **定理 3.3 (佩亚诺存在定理)**
+> **定理 3.3 (Peano 存在定理)**
 > 
 > $f$ 连续时初值问题至少有一个解.
 
@@ -60,7 +60,7 @@ $\blacksquare$
 
 ### 解答 2-4 题1(4)
 
-由伯努利方程, 令 $z=y^{-2}$, 得 $z'-2xz=-2x^3$. 积分因子 $e^{-x^2}$, 解得 $\frac1{y^2}=x^2+1+Ce^{x^2}$. 特解 $y\equiv0$.
+由 Bernoulli 方程, 令 $z=y^{-2}$, 得 $z'-2xz=-2x^3$. 积分因子 $e^{-x^2}$, 解得 $\frac1{y^2}=x^2+1+Ce^{x^2}$. 特解 $y\equiv0$.
 
 $\blacksquare$
 
@@ -86,11 +86,11 @@ $\blacksquare$
 
 ## 2-4 题4
 
-将二阶方程 $y''+p\left(x\right)y'+q\left(x\right)y=0$ 化为里卡蒂方程.
+将二阶方程 $y''+p\left(x\right)y'+q\left(x\right)y=0$ 化为 Riccati 方程.
 
 ### 解答 2-4 题4
 
-令 $z=\frac{y'}y$, 则 $z'=-z^2-p\left(x\right)z-q\left(x\right)$, 即里卡蒂方程.
+令 $z=\frac{y'}y$, 则 $z'=-z^2-p\left(x\right)z-q\left(x\right)$, 即 Riccati 方程.
 
 $\blacksquare$
 

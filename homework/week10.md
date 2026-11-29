@@ -36,7 +36,7 @@ $\blacksquare$
 
 ## 7-2 题3
 
-求解埃尔米特方程 $y''-2xy'+\lambda{}y=0$.
+求解 Hermite 方程 $y''-2xy'+\lambda{}y=0$.
 
 ### 解答 7-2 题3
 
@@ -60,7 +60,7 @@ $\blacksquare$
 
 ### 解答 7-3 题2
 
-由勒让德多项式的母函数, $G=\sum{}P_nt^n$, $G_t=\sum{}nP_nt^{n-1}$. 代入 $\left(1-2xt+t^2\right)G_t=\left(x-t\right)G$, 比较 $t^k$ 系数即得.
+由 Legendre 多项式的母函数, $G=\sum{}P_nt^n$, $G_t=\sum{}nP_nt^{n-1}$. 代入 $\left(1-2xt+t^2\right)G_t=\left(x-t\right)G$, 比较 $t^k$ 系数即得.
 
 $\blacksquare$
 

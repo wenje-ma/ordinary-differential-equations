@@ -108,11 +108,11 @@ $\blacksquare$
 
 ## 6-3 题3
 
-(1) 证明 $y''+q\left(x\right)y=0$ 的两解朗斯基行列式为常数. (2) 已知 $y=e^x$ 为解, 求通解与 $q\left(x\right)$.
+(1) 证明 $y''+q\left(x\right)y=0$ 的两解 Wronski 行列式为常数. (2) 已知 $y=e^x$ 为解, 求通解与 $q\left(x\right)$.
 
 ### 解答 6-3 题3
 
-(1) 由刘维尔公式 (朗斯基行列式的演化公式), $a_1\left(x\right)=0$, 故 $W\left(x\right)\equiv{}W\left(x_0\right)$. (2) $q\left(x\right)=-1$, 通解 $y=C_1e^x+C_2e^{-x}$.
+(1) 由 Liouville 公式 (Wronski 行列式的演化公式), $a_1\left(x\right)=0$, 故 $W\left(x\right)\equiv{}W\left(x_0\right)$. (2) $q\left(x\right)=-1$, 通解 $y=C_1e^x+C_2e^{-x}$.
 
 $\blacksquare$
 

@@ -4,7 +4,7 @@
 > 
 > $y=\varphi\left(x\right)\left[C_1+C_2\int_{x_0}^x\frac1{\varphi^2\left(s\right)}e^{-\int_{x_0}^sp\left(t\right)\mathrm{d}t}\mathrm{d}s\right]$.
 
-> **定理 7.1 (柯西定理)**
+> **定理 7.1 (Cauchy 定理)**
 > 
 > $f$ 解析时, 初值问题在 $x_0$ 邻域内有唯一解析解.
 
@@ -14,7 +14,7 @@
 
 ### 解答 6-3 题5
 
-由**定理 6.2* (解组线性无关的朗斯基行列式判据)**, $W\ne0$, 线性方程组有唯一解. 共同零点蕴含 $W\left(x_0\right)=0$, 矛盾.
+由**定理 6.2* (解组线性无关的 Wronski 行列式判据)**, $W\ne0$, 线性方程组有唯一解. 共同零点蕴含 $W\left(x_0\right)=0$, 矛盾.
 
 $\blacksquare$
 
@@ -30,7 +30,7 @@ $\blacksquare$
 
 ## 6-3 题7
 
-将欧拉方程 $x^ny^{\left(n\right)}+\cdots+a_ny=0$ 化为常系数方程.
+将 Euler 方程 $x^ny^{\left(n\right)}+\cdots+a_ny=0$ 化为常系数方程.
 
 ### 解答 6-3 题7
 
