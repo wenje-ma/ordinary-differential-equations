@@ -18,7 +18,7 @@
 
 ## 6-1 题2(2)
 
-求解初值问题: $x'=\frac{2t}{1+t^2}x$, $y'=-\frac1ty+x+t$, $x\left(1\right)=0$, $y\left(1\right)=\frac43$.
+求解初值问题: $x'=\frac{2t}{1+t^2}x$, $y'=-\frac1ty+x+t$, $x(1)=0$, $y(1)=\frac43$.
 
 ## 6-1 题3
 

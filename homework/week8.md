@@ -14,11 +14,11 @@
 
 ## 6-2 题3(2)
 
-求解初值问题 $y'=\begin{bmatrix}0&-2\\2&0\end{bmatrix}y+\begin{bmatrix}3x\\4\end{bmatrix}$, $y\left(0\right)=\left(2,3\right)^{\top}$.
+求解初值问题 $y'=\begin{bmatrix}0&-2\\2&0\end{bmatrix}y+\begin{bmatrix}3x\\4\end{bmatrix}$, $y(0)=(2,3)^{\top}$.
 
 ## 6-2 题3(4)
 
-求解初值问题 $y'=\begin{bmatrix}16&14&38\\-9&-7&-18\\-4&-4&-11\end{bmatrix}y+\begin{bmatrix}-2e^{-x}\\-3e^{-x}\\2e^{-x}\end{bmatrix}$, $y\left(0\right)=0$.
+求解初值问题 $y'=\begin{bmatrix}16&14&38\\-9&-7&-18\\-4&-4&-11\end{bmatrix}y+\begin{bmatrix}-2e^{-x}\\-3e^{-x}\\2e^{-x}\end{bmatrix}$, $y(0)=0$.
 
 ## 6-2 题4
 
@@ -30,7 +30,7 @@
 
 ## 6-3 题3
 
-(1) 证明 $y''+q\left(x\right)y=0$ 的两解 Wronski 行列式为常数. (2) 已知 $y=e^x$ 为解, 求通解与 $q\left(x\right)$.
+(1) 证明 $y''+q(x)y=0$ 的两解 Wronski 行列式为常数. (2) 已知 $y=e^x$ 为解, 求通解与 $q(x)$.
 
 ## 6-3 题4
 

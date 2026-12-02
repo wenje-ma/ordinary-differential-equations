@@ -18,7 +18,7 @@
 
 ## 2-4 题2(2)
 
-求解 $\left(3uv+v^2\right)\mathrm{d}u+\left(u^2+uv\right)\mathrm{d}v=0$.
+求解 $(3uv+v^2)\mathrm{d}u+(u^2+uv)\mathrm{d}v=0$.
 
 ## 2-4 题2(4)
 
@@ -26,12 +26,12 @@
 
 ## 2-4 题4
 
-将二阶方程 $y''+p\left(x\right)y'+q\left(x\right)y=0$ 化为 Riccati 方程.
+将二阶方程 $y''+p(x)y'+q(x)y=0$ 化为 Riccati 方程.
 
 ## 2-5 题1(2)
 
-求解 $y\mathrm{d}x+\left(2xy-e^{-2y}\right)\mathrm{d}y=0$.
+求解 $y\mathrm{d}x+(2xy-e^{-2y})\mathrm{d}y=0$.
 
 ## 2-5 题1(4)
 
-求解 $y\mathrm{d}x-\left(x^2+y^2+x\right)\mathrm{d}y=0$.
+求解 $y\mathrm{d}x-(x^2+y^2+x)\mathrm{d}y=0$.
