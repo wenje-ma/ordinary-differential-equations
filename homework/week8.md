@@ -2,7 +2,7 @@
 
 ## 6-2 题1(4)
 
-求 $y'=\begin{bmatrix}1&\frac23&-\frac23\\0&\frac23&\frac13\\0&-\frac13&\frac43\end{bmatrix}y$ 的通解.
+求 $y'=\begin{bmatrix}1&\fr23&-\fr23\\0&\fr23&\fr13\\0&-\fr13&\fr43\end{bmatrix}y$ 的通解.
 
 ## 6-2 题2(2)
 
@@ -22,7 +22,7 @@
 
 ## 6-2 题4
 
-求解 $\frac{\mathrm{d}}{\mathrm{d}t}\begin{bmatrix}x\\y\end{bmatrix}=\begin{bmatrix}a&-b\\b&a\end{bmatrix}\begin{bmatrix}x\\y\end{bmatrix}$.
+求解 $\fr{\rm{d}}{\rm{d}t}\begin{bmatrix}x\\y\end{bmatrix}=\begin{bmatrix}a&-b\\b&a\end{bmatrix}\begin{bmatrix}x\\y\end{bmatrix}$.
 
 ## 6-2 题5
 
