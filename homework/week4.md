@@ -10,7 +10,7 @@
 
 ## 3-1 题1
 
-讨论 $y(0)=0$ 的解的唯一性: (1) $y'=|y|^\alpha$; (2) $y'=\begin{cases}0,&y=0\\y\ln|y|,&y\ne0\end{cases}$.
+讨论 $y(0)=0$ 的解的唯一性: (1) $y'=\left|y\right|^\alpha$; (2) $y'=\begin{cases}0,&y=0\\y\ln\left|y\right|,&y\ne0\end{cases}$.
 
 ## 3-1 题2
 

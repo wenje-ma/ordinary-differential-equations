@@ -10,7 +10,7 @@
 
 ## 2-2 题2(4)
 
-求解初值问题 $\frac{\mathrm{d}y}{\mathrm{d}x}=\frac{\ln|x|}{1+y^2}$, $y(1)=0$.
+求解初值问题 $\frac{\mathrm{d}y}{\mathrm{d}x}=\frac{\ln\left|x\right|}{1+y^2}$, $y(1)=0$.
 
 ## 2-2 题3(2)
 
@@ -22,7 +22,7 @@
 
 ## 2-2 题5
 
-证明: $y=a$ 上解局部唯一当且仅当 $|\int_a^{a\pm\varepsilon}\frac{\mathrm{d}y}{f(y)}|=+\infty$.
+证明: $y=a$ 上解局部唯一当且仅当 $\left|\int_a^{a\pm\varepsilon}\frac{\mathrm{d}y}{f(y)}\right|=+\infty$.
 
 ## 2-3 题1(2)
 
