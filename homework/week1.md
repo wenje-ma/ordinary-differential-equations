@@ -2,7 +2,7 @@
 
 ## 1-1 题1(4)
 
-验证 $y=\begin{cases}-\frac14(x-C_1)^2,&x<{}C_1\\0,&C_1\le{}x\le{}C_2\\\frac14(x-C_2)^2,&x>C_2\end{cases}$ 是 $y'=\sqrt{\left|y\right|}$ 的解.
+验证 $y=\begin{cases}-\frac14(x-C_1)^2,&x<{}C_1\\0,&C_1\le{}x\le{}C_2\\\frac14(x-C_2)^2,&x>C_2\end{cases}$ 是 $y'=\sqrt{\lvert{}y\rvert}$ 的解.
 
 ## 1-2 题2(3)
 
