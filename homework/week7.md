@@ -2,23 +2,23 @@
 
 ## 5-4 题1
 
-证明 $z=\fr{\pa\varphi}{\pa\lambda}$ 满足变分方程.
+证明 $z=\frac{\partial\varphi}{\partial\lambda}$ 满足变分方程.
 
 ## 5-4 题2
 
-求 $z=\fr{\pa\varphi}{\pa\eta}$ 满足的方程.
+求 $z=\frac{\partial\varphi}{\partial\eta}$ 满足的方程.
 
 ## 6-1 题1(1)
 
-求 $\fr{\rm{d}y}{\rm{d}t}=\begin{bmatrix}\fr1t&0\\0&\fr1t\end{bmatrix}y$ 的通解.
+求 $\frac{\mathrm{d}y}{\mathrm{d}t}=\begin{bmatrix}\frac1t&0\\0&\frac1t\end{bmatrix}y$ 的通解.
 
 ## 6-1 题1(3)
 
-求 $\fr{\rm{d}y}{\rm{d}t}=\begin{bmatrix}0&1\\-1&0\end{bmatrix}y$ 的通解.
+求 $\frac{\mathrm{d}y}{\mathrm{d}t}=\begin{bmatrix}0&1\\-1&0\end{bmatrix}y$ 的通解.
 
 ## 6-1 题2(2)
 
-求解初值问题: $x'=\fr{2t}{1+t^2}x$, $y'=-\fr1ty+x+t$, $x(1)=0$, $y(1)=\fr43$.
+求解初值问题: $x'=\frac{2t}{1+t^2}x$, $y'=-\frac1ty+x+t$, $x(1)=0$, $y(1)=\frac43$.
 
 ## 6-1 题3
 

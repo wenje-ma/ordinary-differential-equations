@@ -10,7 +10,7 @@
 
 ## 2-4 题1(2)
 
-求解 $y'=\fr{2y-x+5}{2x-y-4}$.
+求解 $y'=\frac{2y-x+5}{2x-y-4}$.
 
 ## 2-4 题1(4)
 
@@ -18,11 +18,11 @@
 
 ## 2-4 题2(2)
 
-求解 $(3uv+v^2)\rm{d}u+(u^2+uv)\rm{d}v=0$.
+求解 $(3uv+v^2)\mathrm{d}u+(u^2+uv)\mathrm{d}v=0$.
 
 ## 2-4 题2(4)
 
-求解 $\fr{\rm{d}y}{\rm{d}x}=\fr{2x^3+3xy^2-7x}{3x^2y+2y^3-8y}$.
+求解 $\frac{\mathrm{d}y}{\mathrm{d}x}=\frac{2x^3+3xy^2-7x}{3x^2y+2y^3-8y}$.
 
 ## 2-4 题4
 
@@ -30,8 +30,8 @@
 
 ## 2-5 题1(2)
 
-求解 $y\rm{d}x+(2xy-e^{-2y})\rm{d}y=0$.
+求解 $y\mathrm{d}x+(2xy-e^{-2y})\mathrm{d}y=0$.
 
 ## 2-5 题1(4)
 
-求解 $y\rm{d}x-(x^2+y^2+x)\rm{d}y=0$.
+求解 $y\mathrm{d}x-(x^2+y^2+x)\mathrm{d}y=0$.
