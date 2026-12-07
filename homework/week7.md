@@ -10,11 +10,11 @@
 
 ## 6-1 题1(1)
 
-求 $\frac{\mathrm{d}y}{\mathrm{d}t}=\begin{bmatrix}\frac1t&0\\0&\frac1t\end{bmatrix}y$ 的通解.
+求 $\frac{dy}{dt}=\begin{bmatrix}\frac1t&0\\0&\frac1t\end{bmatrix}y$ 的通解.
 
 ## 6-1 题1(3)
 
-求 $\frac{\mathrm{d}y}{\mathrm{d}t}=\begin{bmatrix}0&1\\-1&0\end{bmatrix}y$ 的通解.
+求 $\frac{dy}{dt}=\begin{bmatrix}0&1\\-1&0\end{bmatrix}y$ 的通解.
 
 ## 6-1 题2(2)
 
