@@ -2,7 +2,7 @@
 
 ## 2-5 题2
 
-证明: 存在形如 $\mu=\mu(\varphi(x,y))$ 的积分因子的充要条件.
+证明: 存在形如 $\mu=\mu(\phi(x,y))$ 的积分因子的充要条件.
 
 ## 2-5 题4
 
@@ -10,7 +10,7 @@
 
 ## 3-1 题1
 
-讨论 $y(0)=0$ 的解的唯一性: (1) $y'=\lvert{}y\rvert^\alpha$; (2) $y'=\begin{cases}0,&y=0\\y\ln\lvert{}y\rvert,&y\ne0\end{cases}$.
+讨论 $y(0)=0$ 的解的唯一性: (1) $y'=|y|^\alpha$; (2) $y'=\begin{cases}0,&y=0\\y\ln|y|,&y\ne0\end{cases}$.
 
 ## 3-1 题2
 

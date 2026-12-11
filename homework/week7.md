@@ -2,11 +2,11 @@
 
 ## 5-4 题1
 
-证明 $z=\frac{\partial\varphi}{\partial\lambda}$ 满足变分方程.
+证明 $z=\frac{\partial\phi}{\partial\lambda}$ 满足变分方程.
 
 ## 5-4 题2
 
-求 $z=\frac{\partial\varphi}{\partial\eta}$ 满足的方程.
+求 $z=\frac{\partial\phi}{\partial\eta}$ 满足的方程.
 
 ## 6-1 题1(1)
 

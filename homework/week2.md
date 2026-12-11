@@ -10,7 +10,7 @@
 
 ## 2-2 题2(4)
 
-求解初值问题 $\frac{dy}{dx}=\frac{\ln\lvert{}x\rvert}{1+y^2}$, $y(1)=0$.
+求解初值问题 $\frac{dy}{dx}=\frac{\ln|x|}{1+y^2}$, $y(1)=0$.
 
 ## 2-2 题3(2)
 
@@ -22,7 +22,7 @@
 
 ## 2-2 题5
 
-证明: $y=a$ 上解局部唯一当且仅当 $\lvert\int_a^{a\pm\varepsilon}\frac{dy}{f(y)}\rvert=+\infty$.
+证明: $y=a$ 上解局部唯一当且仅当 $|\int_a^{a\pm\epsilon}\frac{dy}{f(y)}|=+\infty$.
 
 ## 2-3 题1(2)
 
@@ -34,4 +34,4 @@
 
 ## 2-3 题3
 
-证明: 若 $y'+a(x)y\le0$, 则 $\varphi(x)\le\varphi(0)e^{-\int_0^xa(s)ds}$.
+证明: 若 $y'+a(x)y\le0$, 则 $\phi(x)\le\phi(0)e^{-\int_0^xa(s)ds}$.
